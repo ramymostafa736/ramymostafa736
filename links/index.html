@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leverage | Links</title>
+<meta name="claude:search" content="Bilingual Arabic and English links page for Leverage, a financial training and advisory firm, opened by scanning the QR code on a business card. It shows the Leverage logo and three large buttons: the website, the company LinkedIn page and the founder's LinkedIn profile. Navy and gold with cream cards, like a link-in-bio or digital business card page.">
+<meta name="description" content="Leverage | Financial Training & Advisory: website, Leverage on LinkedIn and Mahmoud Antar on LinkedIn.">
+<meta name="theme-color" content="#0E1E37">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: Leverage's own site, condensed into one screen: confident navy, gold accents, cream cards.
+IDEA: the logo's rising gold arrow; the page is the back of the business card, opened.
+PICTURE: the white-and-gold Leverage logo on the navy hero grid, with the gold arrow rising across the bottom.
+COLOUR and TYPE: leverageeg.com tokens: navy #0E1E37 / #1E3A5F, gold #C9A227 / #D4AF37, cream #F9F6EE; IBM Plex Sans / IBM Plex Sans Arabic.
+LAYOUT: one centred column, max 460px, three large link cards, mirrored for Arabic.
+*/
+:root{color-scheme:dark;--navy:#0E1E37;--navy-2:#1E3A5F;--navy-3:#0A1730;--gold:#C9A227;--gold-2:#D4AF37;--gold-soft:#E9C86B;--cream:#F9F6EE;--ink:#0B1424;--muted:#5A6B85;
+  --radius:14px;--font:"IBM Plex Sans","IBM Plex Sans Arabic",system-ui,-apple-system,sans-serif;--ease:cubic-bezier(.22,.61,.36,1)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+:root[lang=ar]{--font:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{position:relative;min-height:100svh;background:radial-gradient(110% 70% at 85% 0%,var(--navy-2) 0%,var(--navy) 55%,var(--navy-3) 100%);color:#fff;font:16px/1.6 var(--font);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(#000 25%,transparent 85%);pointer-events:none}
+.top{position:relative;z-index:2;display:flex;justify-content:flex-end;max-width:520px;margin:0 auto;padding:16px max(5vw,16px) 0}
+.lang{min-height:44px;padding:0 18px;border-radius:100px;border:1px solid rgba(201,162,39,.55);background:rgba(201,162,39,.08);color:var(--gold-soft);font:600 14px var(--font);cursor:pointer;transition:background .25s var(--ease)}
+.lang:hover{background:rgba(201,162,39,.18)}
+.lang:focus-visible,.link:focus-visible{outline:3px solid var(--gold-2);outline-offset:3px}
+main{position:relative;z-index:1;max-width:460px;margin:0 auto;padding:6px 20px 130px;display:grid;justify-items:center;text-align:center}
+.logo{width:min(250px,70vw);height:auto;margin-top:8px;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35));animation:in .9s var(--ease) both}
+h1{margin:26px 0 0;font-weight:700;font-size:clamp(26px,7.4vw,32px);line-height:1.15;letter-spacing:-.01em;text-wrap:balance;animation:in .9s var(--ease) both .25s}
+:root[lang=ar] h1{letter-spacing:0;line-height:1.4}
+h1 span{color:var(--gold-2)}
+.links{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px;width:100%}
+.link{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:var(--radius);background:var(--cream);color:var(--navy);text-decoration:none;text-align:start;box-shadow:0 18px 40px rgba(0,0,0,.28);border:1px solid rgba(201,162,39,.25);transition:transform .3s var(--ease),box-shadow .3s var(--ease);opacity:0;animation:up .6s var(--ease) forwards}
+.links li:nth-child(1) .link{animation-delay:.45s}.links li:nth-child(2) .link{animation-delay:.55s}.links li:nth-child(3) .link{animation-delay:.65s}
+.link:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(201,162,39,.35)}
+.link:active{transform:scale(.98)}
+.ic{width:52px;height:52px;border-radius:12px;flex:none;display:grid;place-items:center;background:var(--navy);color:var(--gold-2)}
+.ic svg{width:26px;height:26px}
+.tx{flex:1;display:grid;gap:2px}
+.tx b{font-size:17px;font-weight:600;line-height:1.25}
+.tx small{font-size:13.5px;color:var(--muted);line-height:1.35}
+.go{width:22px;height:22px;flex:none;color:var(--gold)}
+:root[dir=rtl] .go{transform:scaleX(-1)}
+.rule{width:64px;height:2px;margin-top:30px;background:var(--gold);border-radius:2px;opacity:.8}
+footer{margin-top:16px;font-size:13px;color:rgba(255,255,255,.55)}
+.arrow{position:absolute;left:0;right:0;bottom:0;height:110px;pointer-events:none;opacity:.9}
+.arrow svg{width:100%;height:100%;display:block}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:360px){.link{padding:14px}.ic{width:46px;height:46px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.link{opacity:1}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4z"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<div class="top"><button class="lang" id="lang" type="button">العربية</button></div>
+<main>
+  <img class="logo" src="logo-white.png" alt="Leverage | Financial Training &amp; Advisory" width="1065" height="570">
+  <h1 data-h="h1"></h1>
+  <ul class="links">
+    <li><a class="link" href="https://leverageeg.com/" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg></span>
+      <span class="tx"><b data-t="w1"></b><small data-t="w2"></small></span><svg class="go"><use href="#arr"/></svg></a></li>
+    <li><a class="link" href="https://www.linkedin.com/company/leverage-for-financial-training-and-consulting/" target="_blank" rel="noopener">
+      <span class="ic"><svg><use href="#in"/></svg></span>
+      <span class="tx"><b data-t="c1"></b><small data-t="c2"></small></span><svg class="go"><use href="#arr"/></svg></a></li>
+    <li><a class="link" href="https://www.linkedin.com/in/mahmoud-antar-878646127" target="_blank" rel="noopener">
+      <span class="ic"><svg><use href="#in"/></svg></span>
+      <span class="tx"><b data-t="m1"></b><small data-t="m2"></small></span><svg class="go"><use href="#arr"/></svg></a></li>
+  </ul>
+  <div class="rule"></div>
+  <footer data-t="ft"></footer>
+</main>
+<div class="arrow" aria-hidden="true"><svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#C9A227" stop-opacity="0"/><stop offset=".35" stop-color="#C9A227"/><stop offset="1" stop-color="#E9C86B"/></linearGradient></defs>
+  <path d="M-20 108C420 96 900 70 1350 32L1344 18 1412 12 1370 58 1364 44C910 82 420 106 -20 112Z" fill="url(#g)"/>
+</svg></div>
+<script>
+{
+const T = {
+  en: {h1: "Leverage Your <span>Financial Future</span>",
+    w1: "Visit our website", w2: "leverageeg.com · courses, consulting and booking",
+    c1: "Leverage on LinkedIn", c2: "Company news and upcoming courses",
+    m1: "Mahmoud Antar on LinkedIn", m2: "Founder & Lead Trainer",
+    ft: "© 2026 Leverage | ELEVATEEG", btn: "العربية", title: "Leverage | Links"},
+  ar: {h1: "استثمر في <span>مستقبلك المالي</span>",
+    w1: "زُر موقعنا", w2: "leverageeg.com · الكورسات والاستشارات والحجز",
+    c1: "ليفريج على لينكدإن", c2: "أخبار الشركة والكورسات القادمة",
+    m1: "محمود عنتر على لينكدإن", m2: "المؤسس وكبير المدربين",
+    ft: "© 2026 ليفريج | ELEVATEEG", btn: "English", title: "ليفريج | روابط"}
+};
+let lang;
+try { lang = localStorage.getItem("lev-lang"); } catch (e) {}
+if (lang !== "ar" && lang !== "en") lang = (navigator.language || "").startsWith("ar") ? "ar" : "en";
+function apply(){
+  const t = T[lang], r = document.documentElement;
+  r.lang = lang; r.dir = lang === "ar" ? "rtl" : "ltr"; document.title = t.title;
+  document.querySelectorAll("[data-t]").forEach(el => { el.textContent = t[el.dataset.t]; });
+  document.querySelectorAll("[data-h]").forEach(el => { el.innerHTML = t[el.dataset.h]; });
+  document.getElementById("lang").textContent = t.btn;
+}
+document.getElementById("lang").addEventListener("click", () => {
+  lang = lang === "ar" ? "en" : "ar";
+  try { localStorage.setItem("lev-lang", lang); } catch (e) {}
+  apply();
+});
+apply();
+}
+</script>
+</body>
+</html>
