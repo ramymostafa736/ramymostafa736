@@ -158,7 +158,7 @@ ar: {
 }
 };
 /* Public address of the site: QR codes and share links point to SITE + "#verify-<number>". */
-window.LEV_SITE = "https://leverage.eg/";
+window.LEV_SITE = "https://ramymostafa736.github.io/ramymostafa736/leverage-website/";
 
 /* What to take next after each program, with the reason shown to the trainee. */
 window.LEV_PATHS = {

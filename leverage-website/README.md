@@ -50,6 +50,9 @@ move it to a small database or API that returns one record per certificate numbe
   - `qr.svg` and `qr.png` are the QR code alone, for designers.
 - To change the address, run `python3 tools/make_card_qr.py <url>`.
 
-The site is set up for `https://leverage.eg/` (`LEV_SITE` in `assets/js/content.js`). Certificate QR codes open
-`https://leverage.eg/#verify-<number>`. Upload `index.html`, `assets/` and `links/` to the root of leverage.eg.
+Certificate QR codes currently open the GitHub Pages copy of the site:
+`https://ramymostafa736.github.io/ramymostafa736/leverage-website/#verify-<number>` (`LEV_SITE` in `assets/js/content.js`
+and `SITE` in `tools/make_certificate.py`). When the site moves to its own domain, change both, run
+`tools/issue_certificates.py` again to reissue the certificates, and upload the site to the new domain.
+The links page and the business-card QR still point to `https://leverage.eg/`.
 Before printing cards or certificates, check that `https://leverage.eg/links` and a certificate link open correctly.

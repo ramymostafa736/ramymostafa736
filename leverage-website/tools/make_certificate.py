@@ -5,7 +5,7 @@ Edit CERT below (or import render()) to make another certificate.
 """
 import json, os, sys, subprocess, qrcode
 
-SITE = "https://leverage.eg/"   # QR codes open SITE + "#verify-<number>"
+SITE = "https://ramymostafa736.github.io/ramymostafa736/leverage-website/"   # QR codes open SITE + "#verify-<number>"
 CERT = {
   "id": "LEV-FAFI-0147",
   "name": "Omar Khaled Mansour", "name_ar": "عمر خالد منصور",
